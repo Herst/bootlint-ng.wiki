@@ -1,3 +1,7 @@
+Note: Below is the original page from the [Bootlint](https://github.com/twbs/bootlint/wiki) documentation, some of the info here might not apply to Bootlint-NG!
+
+---
+
 # E044
 
 ## `.input-group` must have a `.form-control` and either `.input-group-addon` or `.input-group-btn`.
