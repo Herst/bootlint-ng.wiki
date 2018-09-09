@@ -27,10 +27,10 @@ Warnings represents *potential* errors. **They may have false-positives.**
 
 Errors represent definite errors. Under the assumptions explained in [the "Caveats" section of the README](https://github.com/twbs/bootlint/blob/master/README.md#caveats), they should never have any false-positives.
 
-* [[E001]] (HTML5 `DOCTYPE` required)
+* **[[E001]]** (HTML5 `DOCTYPE` required)
 * [[E002]] (Bootstrap v2 grid)
-* [[E003]] (misplaced `.row`)
-* [[E004]] (nested containers)
+* **[[E003]]** (misplaced `.row`)
+* ~~[[E004]] (nested containers)~~
 * [[E005]] (`.row.col-*-*`)
 * [[E006]] (non-`<input>` `.form-control` within `.input-group`)
 * ~~[[E007]] (`bootstrap.js` & `bootstrap.min.js`)~~
