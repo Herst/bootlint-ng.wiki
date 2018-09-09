@@ -28,7 +28,7 @@ Warnings represents *potential* errors. **They may have false-positives.**
 Errors represent definite errors. Under the assumptions explained in [the "Caveats" section of the README](https://github.com/twbs/bootlint/blob/master/README.md#caveats), they should never have any false-positives.
 
 * **[[E001]]** (HTML5 `DOCTYPE` required)
-* [[E002]] (Bootstrap v2 grid)
+* ~~[[E002]] (Bootstrap v2 grid)~~
 * **[[E003]]** (misplaced `.row`)
 * ~~[[E004]] (nested containers)~~
 * [[E005]] (`.row.col-*-*`)
@@ -56,11 +56,11 @@ Errors represent definite errors. Under the assumptions explained in [the "Cavea
 * [[E027]] (`table.table-responsive`)
 * [[E028]] (`.form-control-feedback` missing `.has-feedback`)
 * [[E029]] (redundant grid column classes)
-* [[E030]] (`.glyphicon-*` without `.glyphicon`)
-* [[E031]] (`.glyphicon` on element with content or children)
+* ~~[[E030]] (`.glyphicon-*` without `.glyphicon`)~~
+* ~~[[E031]] (`.glyphicon` on element with content or children)~~
 * [[E032]] (incorrectly structured modal markup)
 * [[E033]] (`.alert` with dismiss button missing `.alert-dismissible`)
-* [[E034]] (`.close` button is present but isn't first element in `.alert`)
+* ~~[[E034]] (`.close` button is present but isn't first element in `.alert`)~~
 * [[E035]] (`.form-horizontal` or `.form-inline` on `.form-group`)
 * ~~[[E036]] (Multiple `.btn`s or `.dropdown-menu`s in one `.input-group-btn`)~~
 * [[E037]] (`.col-*-0` classes)
