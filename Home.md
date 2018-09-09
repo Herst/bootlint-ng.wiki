@@ -8,17 +8,17 @@ Warnings represents *potential* errors. **They may have false-positives.**
 * [[W002]] (X-UA-Compatible)
 * [[W003]] (`<meta name="viewport">`)
 * [[W004]] (deprecated remote modal)
-* [[W005]] (jQuery)
+* ~~[[W005]] (jQuery)~~
 * [[W006]] (disabled tooltip or popover)
 * [[W007]] (`<button>` missing `type` attribute)
 * [[W008]] (tooltip/popover in `.btn-group` requires `container: 'body'`)
 * [[W009]] (empty spacer column)
 * [[W010]] (`.pull-left` or `.pull-right` in `.media`)
-* [[W011]] (Reserved for #188 / #189)
+* ~~[[W011]] (Reserved for #188 / #189)~~
 * [[W012]] (navbar missing inner container)
-* [[W013]] (Outdated version of Bootstrap)
+* ~~[[W013]] (Outdated version of Bootstrap)~~
 * [[W014]] (Incorrect carousel targets)
-* [[W015]] (Unreleased major version of Bootstrap)
+* ~~[[W015]] (Unreleased major version of Bootstrap)~~
 * [[W016]] (Perhaps you meant to use the `[disabled]` attribute instead of the `.disabled` class on a `.btn`)
 * [[W017]] (`<input>` missing `type` attribute)
 * [[W018]] (`.col-*-12` classes used alone are not useful)
@@ -33,8 +33,8 @@ Errors represent definite errors. Under the assumptions explained in [the "Cavea
 * [[E004]] (nested containers)
 * [[E005]] (`.row.col-*-*`)
 * [[E006]] (non-`<input>` `.form-control` within `.input-group`)
-* [[E007]] (`bootstrap.js` & `bootstrap.min.js`)
-* E008 was replaced by [[W008]]
+* ~~[[E007]] (`bootstrap.js` & `bootstrap.min.js`)~~
+* ~~E008 was replaced by [[W008]]~~
 * [[E009]] (forgot about `input-group-sm`/`input-group-lg`)
 * [[E010]] (input group with multiple `.form-control`s)
 * [[E011]] (`.form-group.input-group`)
