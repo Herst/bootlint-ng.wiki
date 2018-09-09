@@ -53,7 +53,7 @@ Errors represent definite errors. Under the assumptions explained in [the "Cavea
 * [[E024]] (wrong `.panel-heading` parent)
 * [[E025]] (wrong `.panel-footer` parent)
 * [[E026]] (wrong `.panel-title` parent)
-* [[E027]] (`table.table-responsive`)
+* ~~[[E027]] (`table.table-responsive`)~~
 * [[E028]] (`.form-control-feedback` missing `.has-feedback`)
 * [[E029]] (redundant grid column classes)
 * ~~[[E030]] (`.glyphicon-*` without `.glyphicon`)~~
