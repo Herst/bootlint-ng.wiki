@@ -13,7 +13,7 @@ Warnings represents *potential* errors. **They may have false-positives.**
 * [[W007]] (`<button>` missing `type` attribute)
 * [[W008]] (tooltip/popover in `.btn-group` requires `container: 'body'`)
 * [[W009]] (empty spacer column)
-* [[W010]] (`.pull-left` or `.pull-right` in `.media`)
+* ~~[[W010]] (`.pull-left` or `.pull-right` in `.media`)~~
 * ~~[[W011]] (Reserved for #188 / #189)~~
 * [[W012]] (navbar missing inner container)
 * ~~[[W013]] (Outdated version of Bootstrap)~~
@@ -66,7 +66,7 @@ Errors represent definite errors. Under the assumptions explained in [the "Cavea
 * [[E037]] (`.col-*-0` classes)
 * [[E038]] (`.media-left`/`.media-right` outside of `.media`)
 * [[E039]] (`.navbar-left`/`.navbar-right` outside of `.navbar`)
-* [[E040]] (`.modal.hide`)
+* ~~[[E040]] (`.modal.hide`)~~
 * [[E041]] (incorrectly structured carousel markup)
 * [[E042]] (`.form-control` on wrong element or `<input>` of wrong `type`)
 * [[E043]] (btn classes on `<a>`s within `.navbar-nav`s)
